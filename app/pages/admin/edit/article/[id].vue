@@ -1,7 +1,7 @@
 <template>
   <div>
-    <AdminFormSelectItem :label="useTAdminSelect('article')" :options="articleOptions" :selected="selected" @select-item="changeItem" />
-    <h2>{{ useTAdminEdit('article') }}: <strong>{{ currentArticleName }}</strong></h2>
+    <AdminFormSelectItem :label="useTAdmin('SELECT', 'article')" :options="articleOptions" :selected="selected" @select-item="changeItem" />
+    <h2>{{ useTAdmin('EDIT', 'article') }}: <strong>{{ currentArticleName }}</strong></h2>
     <AdminFormArticle :article-id="articleId" @save="save" />
   </div>
 </template>

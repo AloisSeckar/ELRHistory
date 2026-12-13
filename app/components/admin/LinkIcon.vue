@@ -20,5 +20,5 @@ const props = defineProps({
 const isEdit = props.action === 'edit'
 const path = `/admin/${isEdit ? 'edit' : 'add'}/${props.link}`
 const icon = isEdit ? 'wrench' : 'plus'
-const title = isEdit ? useTAdminEdit(props.item) : useTAdminAdd(props.item)
+const title = isEdit ? useTAdmin('EDIT', props.item) : useTAdmin('ADD', props.item)
 </script>

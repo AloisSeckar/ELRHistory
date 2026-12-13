@@ -17,49 +17,49 @@ const titleData = computed(() => {
     return {
       link: 'article',
       page: useT('menu.articles'),
-      text: useTAdminAdd('article'),
+      text: useTAdmin('ADD', 'article'),
     }
   } else if (useRoute().path.includes('galler')) {
     return {
       link: 'gallery',
       page: useT('menu.galleries'),
-      text: useTAdminAdd('gallery'),
+      text: useTAdmin('ADD', 'gallery'),
     }
   } else if (useRoute().path.includes('image')) {
     return {
       link: 'image',
       page: useT('images.title'),
-      text: useTAdminAdd('image'),
+      text: useTAdmin('ADD', 'image'),
     }
   } else if (useRoute().path.includes('book')) {
     return {
       link: 'book',
       page: useT('menu.books'),
-      text: useTAdminAdd('book'),
+      text: useTAdmin('ADD', 'book'),
     }
   } else if (useRoute().path.includes('link')) {
     return {
       link: 'link',
       page: useT('menu.links'),
-      text: useTAdminAdd('link'),
+      text: useTAdmin('ADD', 'link'),
     }
   } else if (useRoute().path.includes('news')) {
     return {
       link: 'news',
       page: useT('news.title'),
-      text: useTAdminAdd('news'),
+      text: useTAdmin('ADD', 'news'),
     }
   } else if (useRoute().path.includes('timeline')) {
     return {
       link: 'timeline',
       page: useT('menu.timeline'),
-      text: useTAdminAdd('timeline'),
+      text: useTAdmin('ADD', 'timeline'),
     }
   } else if (useRoute().path.includes('map')) {
     return {
       link: 'map',
       page: useT('menu.map'),
-      text: useTAdminAdd('map'),
+      text: useTAdmin('ADD', 'map'),
     }
   } else if (useRoute().path.includes('admin')) {
     return {

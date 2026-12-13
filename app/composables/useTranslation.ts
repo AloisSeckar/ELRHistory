@@ -1,21 +1,11 @@
-import { useT as useIgnisT } from '../../node_modules/nuxt-ignis/app/composables/useTranslation'
+type AdminAction = 'ADD' | 'EDIT' | 'SELECT'
 
-export function useT(key: string): string {
-  return useIgnisT(key)
+const adminActionKeys: Record<AdminAction, string> = {
+  ADD: 'admin.add',
+  EDIT: 'admin.edit',
+  SELECT: 'admin.select',
 }
 
-export function useTAdminAdd(key: string): string {
-  return useTAdmin('admin.add', key)
-}
-
-export function useTAdminEdit(key: string): string {
-  return useTAdmin('admin.edit', key)
-}
-
-export function useTAdminSelect(key: string): string {
-  return useTAdmin('admin.select', key)
-}
-
-function useTAdmin(key1: string, key2: string) {
-  return `${useT(key1)} ${useT(`admin.${key2}`)}`
+export function useTAdmin(action: AdminAction, key: string): string {
+  return `${useT(adminActionKeys[action])} ${useT(`admin.${key}`)}`
 }

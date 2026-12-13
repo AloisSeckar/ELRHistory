@@ -1,7 +1,7 @@
 <template>
   <div>
-    <AdminFormSelectItem :label="useTAdminSelect('link')" :options="linkOptions" :selected="selected" @select-item="changeItem" />
-    <h2>{{ useTAdminEdit('link') }}: <strong>{{ currentLinkName }}</strong></h2>
+    <AdminFormSelectItem :label="useTAdmin('SELECT', 'link')" :options="linkOptions" :selected="selected" @select-item="changeItem" />
+    <h2>{{ useTAdmin('EDIT', 'link') }}: <strong>{{ currentLinkName }}</strong></h2>
     <AdminFormLink :link-id="linkId" @save="save" />
   </div>
 </template>

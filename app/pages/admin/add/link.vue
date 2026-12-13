@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h2>{{ useTAdminAdd('link') }}</h2>
+    <h2>{{ useTAdmin('ADD', 'link') }}</h2>
     <AdminFormLink :link-id="-1" @save="save" />
   </div>
 </template>

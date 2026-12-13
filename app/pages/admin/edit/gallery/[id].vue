@@ -1,7 +1,7 @@
 <template>
   <div>
-    <AdminFormSelectItem :label="useTAdminSelect('gallery')" :options="galleryOptions" :selected="selected" @select-item="changeItem" />
-    <h2>{{ useTAdminEdit('gallery') }}: <strong>{{ currentGalleryName }}</strong></h2>
+    <AdminFormSelectItem :label="useTAdmin('SELECT', 'gallery')" :options="galleryOptions" :selected="selected" @select-item="changeItem" />
+    <h2>{{ useTAdmin('EDIT', 'gallery') }}: <strong>{{ currentGalleryName }}</strong></h2>
     <AdminFormGallery :gallery-id="galleryId" @save="save" />
   </div>
 </template>

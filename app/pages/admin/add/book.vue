@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h2>{{ useTAdminAdd('book') }}</h2>
+    <h2>{{ useTAdmin('ADD', 'book') }}</h2>
     <AdminFormBook :book-id="-1" @save="save" />
   </div>
 </template>

@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h2>{{ useTAdminAdd('news') }}</h2>
+    <h2>{{ useTAdmin('ADD', 'news') }}</h2>
     <AdminFormNews :news-id="-1" @save="save" />
   </div>
 </template>

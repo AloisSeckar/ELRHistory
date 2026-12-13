@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h2>{{ useTAdminAdd('timeline') }}</h2>
+    <h2>{{ useTAdmin('ADD', 'timeline') }}</h2>
     <AdminFormTimeline :timeline-id="-1" @save="save" />
   </div>
 </template>

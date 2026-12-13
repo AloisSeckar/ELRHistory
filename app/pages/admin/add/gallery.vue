@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h2>{{ useTAdminAdd('gallery') }}</h2>
+    <h2>{{ useTAdmin('ADD', 'gallery') }}</h2>
     <AdminFormGallery :gallery-id="-1" @save="save" />
   </div>
 </template>

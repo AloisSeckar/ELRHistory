@@ -1,7 +1,7 @@
 <template>
   <div>
-    <AdminFormSelectItem :label="useTAdminSelect('image')" :options="imageOptions" :selected="selected" @select-item="changeItem" />
-    <h2>{{ useTAdminEdit('image') }}: <strong>{{ currentImageName }}</strong></h2>
+    <AdminFormSelectItem :label="useTAdmin('SELECT', 'image')" :options="imageOptions" :selected="selected" @select-item="changeItem" />
+    <h2>{{ useTAdmin('EDIT', 'image') }}: <strong>{{ currentImageName }}</strong></h2>
     <AdminFormImage :image-id="imageId" @save="save" />
   </div>
 </template>

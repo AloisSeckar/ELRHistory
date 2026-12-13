@@ -19,5 +19,5 @@ if (props.action === 'add' && props.item === 'image') {
   link += '/first'
 }
 
-const text = props.action === 'edit' ? useTAdminEdit(props.item) : useTAdminAdd(props.item)
+const text = props.action === 'edit' ? useTAdmin('EDIT', props.item) : useTAdmin('ADD', props.item)
 </script>
