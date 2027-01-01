@@ -97,9 +97,11 @@ export default defineNuxtConfig({
     },
   },
 
-  // required to allow images from Cloudinary
+  // required to allow images and upload widget from Cloudinary
   security: {
     headers: {
+      // production default 'credentialless' blocks the iframe the widget opens
+      crossOriginEmbedderPolicy: 'unsafe-none',
       contentSecurityPolicy: {
         'img-src': ['\'self\'', 'https://res.cloudinary.com/'],
       },
