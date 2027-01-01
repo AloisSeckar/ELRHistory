@@ -54,6 +54,11 @@ export default defineNuxtConfig({
     },
   },
 
+  i18n: {
+    strategy: 'no_prefix',
+    detectBrowserLanguage: false,
+  },
+
   ignis: {
     preset: {
       ui: 'tailwind',
@@ -71,7 +76,6 @@ export default defineNuxtConfig({
     content: {
       i18n: {
         enabled: true,
-        strategy: 'no_prefix',
         default: process.env.NUXT_PUBLIC_LANG || 'en',
       },
       social: {
@@ -100,8 +104,7 @@ export default defineNuxtConfig({
   // required to allow images and upload widget from Cloudinary
   security: {
     headers: {
-      // production default 'credentialless' blocks the iframe the widget opens
-      crossOriginEmbedderPolicy: 'unsafe-none',
+      crossOriginEmbedderPolicy: 'unsafe-none', // fix #207
       contentSecurityPolicy: {
         'img-src': ['\'self\'', 'https://res.cloudinary.com/'],
       },
